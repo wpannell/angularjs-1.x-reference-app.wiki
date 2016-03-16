@@ -8,4 +8,9 @@
 
 #### git: ```http://git-scm.com/download/win```
 
+#### cf-cli: ```http://github.com/cloudfoundry/cli``` scroll down to downloads - windows 64-bit installer:  ```v4.2.2```
+
+#### bluemix: ```https://api.ng.bluemix.net```
+
+#### webstorm ```https://jetbrains.com/webstorm```
 
