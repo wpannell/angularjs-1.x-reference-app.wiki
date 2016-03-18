@@ -24,7 +24,7 @@
 
 ***
 
-###### [github desktop client](http://desktop/github.com)
+###### [github desktop client](https://desktop.github.com/)
 
 ***
 
