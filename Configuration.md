@@ -1,7 +1,7 @@
 ***
 ***
 ###### [link to this wiki](https://github.com/wpannell/angularjs-1.x-reference-app/wiki)
-
+##### ```https://github.com/wpannell/angularjs-1.x-reference-app/wiki```
 ***
 ***
 ###### slack api key:  
