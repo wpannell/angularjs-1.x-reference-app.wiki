@@ -1,41 +1,9 @@
 ***
 ***
-###### [link to this wiki:](https://github.com/wpannell/angularjs-1.x-reference-app/wiki)
-##### ```https://github.com/wpannell/angularjs-1.x-reference-app/wiki```
+###### [angular tutorial:](https://docs.angularjs.org/tutorial/)
 ***
+###### [angular material:](https://material.angularjs.org/latest/)
 ***
-###### slack api key:  
-##### ```xoxp-25745113927-25736110644-25757334722-0ed98fb7d3```
-
+###### [material design icons:](https://design.google.com/icons/)
 ***
-###### saucelabs configuration: 
-###### (you need to come up front with the coaches to receive an invite to your slack channel)
-##### name: ```wilpannell``` key:  ```3bb03f9a-f6a7-46ad-9c22-f13e76ef7433```
-
-***
-
-###### [node.js for microsoft windows](http://nodejs.org/en/download/release/v4.2.2-x64.msi): 
-##### version:  ```v4.2.2```
-
-***
-
-###### [git for windows](http://git-scm.com/download/win)
-
-***
-
-###### [github desktop client](http://desktop/github.com)
-
-***
-
-###### [cloud foundry commandline interface](http://github.com/cloudfoundry/cli) 
-##### scroll down to downloads - windows 64-bit installer:  ```v4.2.2```
-
-***
-
-###### bluemix API endpoint: ```https://api.ng.bluemix.net```
-
-***
-
-###### [webstorm](https://jetbrains.com/webstorm)
-
 ***
