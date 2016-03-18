@@ -9,6 +9,8 @@ addition, subtraction, multiplication, division, and divde-by-zero errors
 ***
 ###### [fizzbuzz](http://codingdojo.org/cgi-bin/index.pl?KataFizzBuzz)  
 ***
+###### prime factors  
+***
 ###### adding fractions kata:  
 ```
 a simple javascript implementation of a calculator that handles
