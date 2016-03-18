@@ -1,9 +1,12 @@
 ***
+###### [link to this wiki](https://github.com/wpannell/angularjs-1.x-reference-app/wiki)
+
+***
+***
 ###### slack api key:  
 ##### ```xoxp-25745113927-25736110644-25757334722-0ed98fb7d3```
 
 ***
-
 ###### saucelabs configuration: 
 ###### (you need to come up front with the coaches to receive an invite to your slack channel)
 ##### name: ```wilpannell``` key:  ```3bb03f9a-f6a7-46ad-9c22-f13e76ef7433```
