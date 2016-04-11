@@ -7,5 +7,5 @@
 ***
 ###### [Jeff Gothelf - Lean UX Workshop](https://www.safaribooksonline.com/library/view/lean-ux-workshop/9781491904602/)  
 ***
-###### [Neal Ford - Lean UX Workshop](https://www.safaribooksonline.com/library/view/neal-ford-on/9781449314439//)  
+###### [Neal Ford - Agile Engineering Workshop](https://www.safaribooksonline.com/library/view/neal-ford-on/9781449314439//)  
 ***
