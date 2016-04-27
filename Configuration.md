@@ -10,8 +10,7 @@
 ###### slack api key:  
 ##### ```xoxp-25745113927-25736110644-25757334722-0ed98fb7d3```
 ***
-###### saucelabs configuration: 
-##### name: ```wilpannell``` key:  ```3bb03f9a-f6a7-46ad-9c22-f13e76ef7433```
+###### sign up for your saucelabs account [here](https://saucelabs.com/signup/trial?utm_source=google&utm_medium=cpc&utm_term=saucelabs&utm_campaignid=361796578&utm_adgroupid=29036093218&utm_creative=99191454658&utm_matchtype=e&utm_placement=&utm_device=c&utm_network=g&gclid=CjwKEAjwxoG5BRCC7ezlzNmR8HUSJAAre36jXyTe-NLKupdG7kdqI_clGzIlbaJw5I_kIGWIa2j8sRoCWnHw_wcB) 
 
 ***
 
