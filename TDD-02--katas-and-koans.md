@@ -7,8 +7,6 @@
 ***
 ###### happy/sad/exception path palindrome kata 
 ***
-###### [fizzbuzz](http://codingdojo.org/cgi-bin/index.pl?KataFizzBuzz)  
-***
 ###### simple calculator kata  
 ```
 a simple javascript implementation of a calculator that handles
