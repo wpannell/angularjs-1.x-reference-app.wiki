@@ -7,13 +7,13 @@
 ***
 ###### happy/sad/exception path palindrome kata 
 ***
+###### [stack](https://drive.google.com/file/d/0B2p_7qHqIpH5c1ZreHoxeEMwdWM/view?usp=sharing)  
+***
 ###### simple calculator kata  
 ```
 a simple javascript implementation of a calculator that handles
 addition, subtraction, multiplication, division, and divide-by-zero errors
 ```
-***
-###### [stack](https://drive.google.com/file/d/0B2p_7qHqIpH5c1ZreHoxeEMwdWM/view?usp=sharing)  
 ***
 ###### prime factors  
 ***
