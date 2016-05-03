@@ -11,5 +11,6 @@
 (statement->recursion)
 (if->while)
 (expression->function) replacing an expression with a function or algorithm
-(variable->assignment) replacing the value of a variable.````
+(variable->assignment) replacing the value of a variable.
+````
 ***
